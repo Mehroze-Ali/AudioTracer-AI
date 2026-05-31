@@ -1,0 +1,15 @@
+# .gitignore
+
+# Ignore the massive downloaded models and database
+models/
+whisper_database.pkl
+
+# Ignore audio test files
+test_audio/
+
+# Python standard ignores
+__pycache__/
+*.pyc
+.env
+venv/
+env/
